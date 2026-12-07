@@ -4,7 +4,7 @@ From a handheld LiDAR scan of real trees to a full, reproducible point-cloud ana
 
 > **Sponsored project.** This project and the accompanying video were sponsored by FJD Trion, who provided the FJD Trion V4e Go handheld LiDAR scanner, the FJD Trion V4e Pro RTK receiver and the FJD Trion Model software. The analysis, code and conclusions are my own.
 
-Video walkthrough: [YOUTUBE LINK]
+Video walkthrough: https://youtu.be/PZA8cxxV9mg
 
 ## What is inside
 
